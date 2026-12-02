@@ -1,1 +1,5 @@
 # conscience-artificielle
+
+
+---
+Dépôt central : [LES-3-CERVEAUX-](https://github.com/frequence7418/LES-3-CERVEAUX-) — la page principale et l'API ConscienceAPI sont là ; ce dépôt-ci y est relié (règle passerelle : tout passe par le dépôt central).
